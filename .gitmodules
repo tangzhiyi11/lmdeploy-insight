@@ -1,0 +1,6 @@
+[submodule "dlinfer"]
+	path = dlinfer
+	url = git@github.com:tangzhiyi11/dlinfer.git
+[submodule "lmdeploy"]
+	path = lmdeploy
+	url = git@github.com:tangzhiyi11/lmdeploy.git
